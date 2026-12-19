@@ -1,0 +1,63 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+}
+
+:root {
+  color-scheme: dark;
+  --panel-bg: rgba(20, 27, 36, 0.94);
+  --panel-elevated: rgba(29, 39, 51, 0.96);
+  --panel-border: rgba(244, 241, 234, 0.14);
+  --ink-primary: #f4f1ea;
+  --ink-muted: #b4becc;
+  --accent-amber: #f59e0b;
+  --accent-teal: #14b8a6;
+  --accent-coral: #f97316;
+  --accent-rose: #fb7185;
+  --accent-emerald: #10b981;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  font-family: var(--font-sans);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for modals */
+.game-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.game-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+.game-scroll::-webkit-scrollbar-thumb {
+  background: rgba(244, 241, 234, 0.22);
+  border-radius: 3px;
+}
+.game-scroll::-webkit-scrollbar-thumb:hover {
+  background: rgba(244, 241, 234, 0.36);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

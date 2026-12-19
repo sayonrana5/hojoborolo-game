@@ -1,0 +1,6 @@
+{
+  "name": "BTech Survival: The Real College Life",
+  "description": "A colorful 3D Indian engineering college-life simulator. Survive hostel mornings, lazy roommates, strict wardens, attendance rules, assignments, Maggi breaks, and eight semesters of BTech chaos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
